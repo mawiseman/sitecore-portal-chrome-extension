@@ -20,6 +20,7 @@ class SecurityUtils {
     /^https:\/\/([a-zA-Z0-9\-]+\.)*sitecorecloud\.io($|\/.*$|\?.*$)$/,
     /^https:\/\/([a-zA-Z0-9\-]+\.)*sitecorecontenthub\.cloud($|\/.*$|\?.*$)$/,
     /^https:\/\/([a-zA-Z0-9\-]+\.)*sitecore\.cloud($|\/.*$|\?.*$)$/,
+    /^https:\/\/([a-zA-Z0-9\-]+\.)*sitecoresandbox\.cloud($|\/.*$|\?.*$)$/,
     /^https:\/\/([a-zA-Z0-9\-]+\.)*sitecorecommerce\.cloud($|\/.*$|\?.*$)$/,
     /^https:\/\/([a-zA-Z0-9\-]+\.)*stylelabs\.cloud($|\/.*$|\?.*$)$/,
     /^https:\/\/([a-zA-Z0-9\-]+\.)*stylelabs\.io($|\/.*$|\?.*$)$/,

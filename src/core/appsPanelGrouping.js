@@ -174,6 +174,8 @@ class AppsPanelGrouper {
       const paragraphs = tile.querySelectorAll('p');
       if (paragraphs[0]) paragraphs[0].style.display = 'none'; // product name now lives in the group header
       if (paragraphs[1]) {
+        // Sitecore middle-truncates long names ("Recursion ...ContentSDK"); data-appname holds the full one.
+        if (tile.dataset.appname) paragraphs[1].textContent = tile.dataset.appname;
         paragraphs[1].classList.add('qtl-qualifier');
         paragraphs[1].style.textAlign = 'left';
         const wrapper = paragraphs[1].parentElement;
